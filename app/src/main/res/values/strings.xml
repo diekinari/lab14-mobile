@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Задание 14</string>
+    <string name="title_main">Проверка сети</string>
+    <string name="btn_check">Проверить подключение</string>
+</resources>
